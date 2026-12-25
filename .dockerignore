@@ -1,0 +1,6 @@
+*
+!requirements*.txt
+!tests/
+!softieee/
+**/__pycache__
+!pyproject.toml
