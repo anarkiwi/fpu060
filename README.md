@@ -14,3 +14,5 @@ make test
 ```
 
 `make build` needs Docker and writes the files to `build/`. Set `OUTPUT` for another directory. `make dist` tags the same files as the image `fpu060:local` for other Docker builds.
+
+Pushing a `v*` tag publishes the three files as a [release](https://github.com/anarkiwi/fpu060/releases).
