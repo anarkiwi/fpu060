@@ -1,0 +1,12 @@
+black
+clang-format
+greenlet
+machine68k
+mpmath
+numpy
+pylint
+pysayme==0.15.0
+pytest
+pytest-cov
+pytest-xdist
+tqdm==4.70.2
