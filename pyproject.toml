@@ -6,3 +6,9 @@ disable = ["missing-function-docstring", "missing-class-docstring"]
 generated-members = ["mp\\..*"]
 [tool.coverage.run]
 omit = ["tests/*"]
+[tool.pysayme]
+roots = ["softieee", "tests"]
+requirements = ["requirements.txt", "requirements-test.txt"]
+strict-roots = true
+strict-reasons = true
+vectorize = true
