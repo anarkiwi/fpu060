@@ -5,7 +5,7 @@ machine68k
 mpmath
 numpy
 pylint
-pysayme==0.15.0
+pysayme==0.16.0
 pytest
 pytest-cov
 pytest-xdist
