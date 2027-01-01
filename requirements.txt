@@ -1,1 +1,1 @@
-amitools==0.10.2
+amitools==0.11.0
